@@ -1,0 +1,2 @@
+#!/usr/bin/env sh
+exec node "$HOME/.pi/agent/bin/pi-cc-cx.mjs" "$@"
